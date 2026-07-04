@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0f1123;
+  color: #f0f0f0;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.app-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.1rem;
+  color: #ffd700;
+  line-height: 1.6;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.app-title span {
+  display: block;
+  font-size: 0.55rem;
+  color: #a0a8c8;
+  margin-top: 0.4rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.win-banner {
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, #ffd700 0%, #ffaa00 100%);
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.75rem;
+  color: #1a1f36;
+  animation: pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.01); }
+}
